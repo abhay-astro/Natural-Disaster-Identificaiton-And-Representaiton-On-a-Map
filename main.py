@@ -124,10 +124,10 @@ class App(customtkinter.CTk):
         # self.textbox.insert("0.0", "Some example text!\n" * 50)        #textbox to display tweets
 
     #================= setting up twitter api =======================
-        self.ACCESS_TOKEN = '1574425806545117184-7A5qOM7dRe5UjCCuUVdzjbmuhOeICr'
-        self.ACCESS_SECRET = 'lyz9sy828kUYX0c2429lce4eCjFJR0RHKx0189BczBczz'
-        self.CONSUMER_KEY = 'qkBxRRYAv1KGXLLQqg6FkzlP4'
-        self.CONSUMER_SECRET = '3rAK403gUYnKAmccEO2sQOKjnakjZuPS9uyQZ97UZuSrnalAUi'
+        self.ACCESS_TOKEN = ''
+        self.ACCESS_SECRET = ''
+        self.CONSUMER_KEY = ''
+        self.CONSUMER_SECRET = ''
 
 
         # Create API object
@@ -257,4 +257,5 @@ class App(customtkinter.CTk):
 if __name__ == "__main__":
     app = App()
     app.start()
+
 
